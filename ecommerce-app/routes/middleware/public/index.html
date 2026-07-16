@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loam & Co. — Plants, pots & garden tools</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="/index.html" class="brand">Loam<span class="dot">&</span>Co.</a>
+    <div class="nav-links" id="nav-user"></div>
+    <a href="/cart.html" class="nav-links">Cart<span class="cart-badge" id="cart-count"></span></a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="container">
+    <h1>Good soil, good tools, good plants.</h1>
+    <p>Everything you need to keep a home full of green things — hand-picked pots, honest tools, and plants that forgive you when you forget to water them.</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="filter-row" id="filter-row">
+    <button class="filter-pill active" data-category="">All</button>
+    <input type="text" class="search-box" id="search-box" placeholder="Search products…">
+  </div>
+
+  <div id="alert-slot"></div>
+  <div class="product-grid" id="product-grid">
+    <p>Loading products…</p>
+  </div>
+</div>
+
+<footer>Loam & Co. — a demo store built with Express, SQLite &amp; vanilla JS.</footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/nav.js"></script>
+<script src="/js/main.js"></script>
+</body>
+</html>
